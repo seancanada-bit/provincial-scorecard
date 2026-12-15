@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-13T23:37:47.633Z",
+  "lastUpdated": "2026-12-15T04:46:50.925Z",
   "national": {
     "avgComposite": 60,
     "avgHealthcare": 66,
-    "avgHousing": 50,
+    "avgHousing": 49,
     "avgFiscal": 46,
     "avgInfrastructure": 41,
     "avgEconomy": 76,
@@ -43,12 +43,12 @@
           "priceScore": 26,
           "housingStartsPer1000Growth": 7.78,
           "startsScore": 0,
-          "rentInflationPct": -1.3,
+          "rentInflationPct": -1,
           "rentScore": 0,
           "coreHousingNeedPct": 16.8,
           "coreHousingNeedScore": 73,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 11108 units/qtr (2026-04-01); Rent CPI YoY -1.3% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 11108 units/qtr (2026-04-01); Rent CPI YoY -1% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 7,
@@ -212,7 +212,7 @@
         "grade": "D",
         "rentToIncomePct": 27.5,
         "rentScore": 86,
-        "groceryIndex": 96.5,
+        "groceryIndex": 96.4,
         "groceryScore": 11,
         "annualEnergyCost": 2085,
         "energyScore": 24,
@@ -220,8 +220,8 @@
         "insuranceScore": 82,
         "childcareMonthlyAvg": 897,
         "childcareScore": 55,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 96.5 (relative food CPI, 2026-09-01); Food CPI change 0.2%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 96.4 (relative food CPI, 2026-10-01); Food CPI change -1.1%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -235,16 +235,16 @@
         "compositeDelta": 0,
         "prevDuckScore": 66,
         "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "prevDate": "2026-12-13"
       }
     },
     {
       "code": "AB",
       "name": "Alberta",
       "premierName": "Danielle Smith",
-      "composite": 65,
+      "composite": 64,
       "grade": "C",
-      "valueScore": 93,
+      "valueScore": 91,
       "categories": {
         "healthcare": {
           "score": 61,
@@ -259,19 +259,19 @@
           "dataDate": "2025-01-01T00:00:00.000Z"
         },
         "housing": {
-          "score": 66,
+          "score": 62,
           "grade": "C",
           "mlsHpiBenchmark": 490000,
           "mlsHpiYoyPct": 0.3,
           "priceScore": 14,
           "housingStartsPer1000Growth": 10.14,
           "startsScore": 0,
-          "rentInflationPct": 3,
-          "rentScore": 30,
+          "rentInflationPct": 2.8,
+          "rentScore": 28,
           "coreHousingNeedPct": 10.8,
           "coreHousingNeedScore": 23,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 12936 units/qtr (2026-04-01); Rent CPI YoY 3% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 12936 units/qtr (2026-04-01); Rent CPI YoY 2.8% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 61,
@@ -431,20 +431,20 @@
         "sourceNotes": "Fraser Institute Tax Simulator 2024; CCPA Child Care Fee Survey 2024; Stats Canada Table 14-10-0023-01"
       },
       "purchasingPower": {
-        "score": 46,
+        "score": 45,
         "grade": "D",
         "rentToIncomePct": 18.9,
         "rentScore": 38,
-        "groceryIndex": 99.7,
-        "groceryScore": 26,
+        "groceryIndex": 99.2,
+        "groceryScore": 24,
         "annualEnergyCost": 2552,
         "energyScore": 41,
         "autoInsuranceAnnual": 1952,
         "insuranceScore": 90,
         "childcareMonthlyAvg": 1242,
         "childcareScore": 81,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 99.7 (relative food CPI, 2026-09-01); Food CPI change 0.6%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 99.2 (relative food CPI, 2026-10-01); Food CPI change -1.4%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -455,10 +455,10 @@
       },
       "trend": {
         "prevComposite": 65,
-        "compositeDelta": 0,
+        "compositeDelta": -1,
         "prevDuckScore": 93,
-        "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "duckDelta": -2,
+        "prevDate": "2026-12-13"
       }
     },
     {
@@ -489,12 +489,12 @@
           "priceScore": 5,
           "housingStartsPer1000Growth": 7.2,
           "startsScore": 0,
-          "rentInflationPct": -4.2,
+          "rentInflationPct": -2.9,
           "rentScore": 0,
           "coreHousingNeedPct": 11.5,
           "coreHousingNeedScore": 29,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 2302 units/qtr (2026-04-01); Rent CPI YoY -4.2% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 2302 units/qtr (2026-04-01); Rent CPI YoY -2.9% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 38,
@@ -647,7 +647,7 @@
         "grade": "F",
         "rentToIncomePct": 15.3,
         "rentScore": 18,
-        "groceryIndex": 102,
+        "groceryIndex": 101.9,
         "groceryScore": 36,
         "annualEnergyCost": 2702,
         "energyScore": 47,
@@ -655,8 +655,8 @@
         "insuranceScore": 31,
         "childcareMonthlyAvg": 912,
         "childcareScore": 56,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 102 (relative food CPI, 2026-09-01); Food CPI change 0.2%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 101.9 (relative food CPI, 2026-10-01); Food CPI change -1.3%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -670,7 +670,7 @@
         "compositeDelta": 0,
         "prevDuckScore": 64,
         "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "prevDate": "2026-12-13"
       }
     },
     {
@@ -701,12 +701,12 @@
           "priceScore": 0,
           "housingStartsPer1000Growth": 7.27,
           "startsScore": 0,
-          "rentInflationPct": -3.1,
+          "rentInflationPct": -4,
           "rentScore": 0,
           "coreHousingNeedPct": 14.2,
           "coreHousingNeedScore": 52,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 2759 units/qtr (2026-04-01); Rent CPI YoY -3.1% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 2759 units/qtr (2026-04-01); Rent CPI YoY -4% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 87,
@@ -859,16 +859,16 @@
         "grade": "F",
         "rentToIncomePct": 16.9,
         "rentScore": 27,
-        "groceryIndex": 99.2,
-        "groceryScore": 24,
+        "groceryIndex": 98.9,
+        "groceryScore": 22,
         "annualEnergyCost": 2013,
         "energyScore": 22,
         "autoInsuranceAnnual": 1060,
         "insuranceScore": 31,
         "childcareMonthlyAvg": 584,
         "childcareScore": 32,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 99.2 (relative food CPI, 2026-09-01); Food CPI change 0.4%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 98.9 (relative food CPI, 2026-10-01); Food CPI change -1.1%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -882,7 +882,7 @@
         "compositeDelta": 0,
         "prevDuckScore": 57,
         "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "prevDate": "2026-12-13"
       }
     },
     {
@@ -913,12 +913,12 @@
           "priceScore": 29,
           "housingStartsPer1000Growth": 4.37,
           "startsScore": 0,
-          "rentInflationPct": -1.1,
-          "rentScore": 0,
+          "rentInflationPct": 0.1,
+          "rentScore": 1,
           "coreHousingNeedPct": 13.6,
           "coreHousingNeedScore": 47,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 17786 units/qtr (2026-04-01); Rent CPI YoY -1.1% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 17786 units/qtr (2026-04-01); Rent CPI YoY 0.1% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 52,
@@ -1082,7 +1082,7 @@
         "grade": "C-",
         "rentToIncomePct": 25.1,
         "rentScore": 73,
-        "groceryIndex": 101.1,
+        "groceryIndex": 101,
         "groceryScore": 32,
         "annualEnergyCost": 2365,
         "energyScore": 34,
@@ -1090,8 +1090,8 @@
         "insuranceScore": 77,
         "childcareMonthlyAvg": 1456,
         "childcareScore": 97,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 101.1 (relative food CPI, 2026-09-01); Food CPI change 0.2%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 101 (relative food CPI, 2026-10-01); Food CPI change -0.9%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -1105,7 +1105,7 @@
         "compositeDelta": 0,
         "prevDuckScore": 71,
         "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "prevDate": "2026-12-13"
       }
     },
     {
@@ -1136,12 +1136,12 @@
           "priceScore": 6,
           "housingStartsPer1000Growth": 6.79,
           "startsScore": 0,
-          "rentInflationPct": -3,
+          "rentInflationPct": -3.9,
           "rentScore": 0,
           "coreHousingNeedPct": 12.4,
           "coreHousingNeedScore": 37,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 15399 units/qtr (2026-04-01); Rent CPI YoY -3% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 15399 units/qtr (2026-04-01); Rent CPI YoY -3.9% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 57,
@@ -1290,20 +1290,20 @@
         "sourceNotes": "Fraser Institute Tax Simulator 2024; CCPA Child Care Fee Survey 2024; Stats Canada Table 14-10-0023-01"
       },
       "purchasingPower": {
-        "score": 24,
+        "score": 25,
         "grade": "F",
         "rentToIncomePct": 19.5,
         "rentScore": 42,
-        "groceryIndex": 99.6,
-        "groceryScore": 25,
+        "groceryIndex": 100.1,
+        "groceryScore": 28,
         "annualEnergyCost": 1626,
         "energyScore": 8,
         "autoInsuranceAnnual": 717,
         "insuranceScore": 8,
         "childcareMonthlyAvg": 196,
         "childcareScore": 3,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 99.6 (relative food CPI, 2026-09-01); Food CPI change -0.4%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 100.1 (relative food CPI, 2026-10-01); Food CPI change -0.4%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -1317,7 +1317,7 @@
         "compositeDelta": 0,
         "prevDuckScore": 55,
         "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "prevDate": "2026-12-13"
       }
     },
     {
@@ -1348,12 +1348,12 @@
           "priceScore": 14,
           "housingStartsPer1000Growth": 6.51,
           "startsScore": 0,
-          "rentInflationPct": -9.6,
+          "rentInflationPct": -6.9,
           "rentScore": 0,
           "coreHousingNeedPct": 10.2,
           "coreHousingNeedScore": 18,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 1439 units/qtr (2026-04-01); Rent CPI YoY -9.6% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 1439 units/qtr (2026-04-01); Rent CPI YoY -6.9% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 57,
@@ -1502,20 +1502,20 @@
         "sourceNotes": "Fraser Institute Tax Simulator 2024; CCPA Child Care Fee Survey 2024; Stats Canada Table 14-10-0023-01"
       },
       "purchasingPower": {
-        "score": 41,
+        "score": 42,
         "grade": "D",
         "rentToIncomePct": 18.2,
         "rentScore": 34,
-        "groceryIndex": 105.5,
-        "groceryScore": 52,
+        "groceryIndex": 105.6,
+        "groceryScore": 53,
         "annualEnergyCost": 3143,
         "energyScore": 62,
         "autoInsuranceAnnual": 847,
         "insuranceScore": 16,
         "childcareMonthlyAvg": 619,
         "childcareScore": 35,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 105.5 (relative food CPI, 2026-09-01); Food CPI change 0%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 105.6 (relative food CPI, 2026-10-01); Food CPI change -0.4%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -1529,7 +1529,7 @@
         "compositeDelta": 0,
         "prevDuckScore": 56,
         "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "prevDate": "2026-12-13"
       }
     },
     {
@@ -1560,12 +1560,12 @@
           "priceScore": 13,
           "housingStartsPer1000Growth": 7.25,
           "startsScore": 0,
-          "rentInflationPct": -9.4,
+          "rentInflationPct": -7.8,
           "rentScore": 0,
           "coreHousingNeedPct": 13.8,
           "coreHousingNeedScore": 48,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 2000 units/qtr (2026-04-01); Rent CPI YoY -9.4% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 2000 units/qtr (2026-04-01); Rent CPI YoY -7.8% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 40,
@@ -1726,8 +1726,8 @@
         "insuranceScore": 20,
         "childcareMonthlyAvg": 631,
         "childcareScore": 36,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 102.9 (relative food CPI, 2026-09-01); Food CPI change 0%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 102.9 (relative food CPI, 2026-10-01); Food CPI change -0.4%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -1741,7 +1741,7 @@
         "compositeDelta": 0,
         "prevDuckScore": 54,
         "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "prevDate": "2026-12-13"
       }
     },
     {
@@ -1772,12 +1772,12 @@
           "priceScore": 12,
           "housingStartsPer1000Growth": 11.19,
           "startsScore": 0,
-          "rentInflationPct": -4.5,
+          "rentInflationPct": -5.3,
           "rentScore": 0,
           "coreHousingNeedPct": 13.1,
           "coreHousingNeedScore": 43,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 512 units/qtr (2026-04-01); Rent CPI YoY -4.5% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 512 units/qtr (2026-04-01); Rent CPI YoY -5.3% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 7,
@@ -1930,7 +1930,7 @@
         "grade": "D",
         "rentToIncomePct": 20.3,
         "rentScore": 46,
-        "groceryIndex": 106.8,
+        "groceryIndex": 106.7,
         "groceryScore": 58,
         "annualEnergyCost": 3726,
         "energyScore": 83,
@@ -1938,8 +1938,8 @@
         "insuranceScore": 12,
         "childcareMonthlyAvg": 398,
         "childcareScore": 18,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 106.8 (relative food CPI, 2026-09-01); Food CPI change 0.2%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 106.7 (relative food CPI, 2026-10-01); Food CPI change 0.1%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -1953,7 +1953,7 @@
         "compositeDelta": 0,
         "prevDuckScore": 53,
         "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "prevDate": "2026-12-13"
       }
     },
     {
@@ -1984,12 +1984,12 @@
           "priceScore": 21,
           "housingStartsPer1000Growth": 3.96,
           "startsScore": 0,
-          "rentInflationPct": -8.6,
+          "rentInflationPct": -9,
           "rentScore": 0,
           "coreHousingNeedPct": 9.8,
           "coreHousingNeedScore": 15,
-          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Housing starts 547 units/qtr (2026-04-01); Rent CPI YoY -8.6% (2025-10-01)",
-          "dataDate": "2026-12-13T00:00:00.000Z"
+          "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Housing starts 547 units/qtr (2026-04-01); Rent CPI YoY -9% (2025-11-01)",
+          "dataDate": "2026-12-15T00:00:00.000Z"
         },
         "fiscal": {
           "score": 50,
@@ -2142,16 +2142,16 @@
         "grade": "F",
         "rentToIncomePct": 15.4,
         "rentScore": 19,
-        "groceryIndex": 99.1,
-        "groceryScore": 23,
+        "groceryIndex": 99.3,
+        "groceryScore": 24,
         "annualEnergyCost": 2979,
         "energyScore": 56,
         "autoInsuranceAnnual": 1128,
         "insuranceScore": 35,
         "childcareMonthlyAvg": 598,
         "childcareScore": 33,
-        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-13. Grocery index 99.1 (relative food CPI, 2026-09-01); Food CPI change -0.1%",
-        "dataDate": "2026-12-13T00:00:00.000Z"
+        "sourceNotes": "StatsCan WDS auto-refresh 2026-12-15. Grocery index 99.3 (relative food CPI, 2026-10-01); Food CPI change 0%",
+        "dataDate": "2026-12-15T00:00:00.000Z"
       },
       "lastUpdated": {
         "healthcare": "2025-01-01T00:00:00.000Z",
@@ -2165,7 +2165,7 @@
         "compositeDelta": 0,
         "prevDuckScore": 51,
         "duckDelta": 0,
-        "prevDate": "2026-12-12"
+        "prevDate": "2026-12-13"
       }
     }
   ],
